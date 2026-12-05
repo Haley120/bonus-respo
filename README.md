@@ -1,12 +1,18 @@
 # Information for CPSC 292 Bonus
+
 ## Chapman University, Fall 2026
+
 ## Name: Haley Guevara
 
-This is the course information page for CPSC 292 Intro to Exploratory Data Analysis. It will contain all materials (except graded material): assignments, lecture notes, project info and handouts, the [syllabus](https://github.com/CPSC-292/Fall2026-CourseInfo/blob/main/Syllabus.md) and course schedules (released for each unit). These will be updated regularly. 
+This repository was created for the CPSC 292 Bonus Assignment on Version Control.
 
-## About website
+## About This Repository
 
-This public respistory contains, READ.me file, two R scripts, and 3 commits.
+This public repository contains:
+- An RStudio Project file (.Rproj)
+- An R script (.R)
+- A README.md file
 
+## Purpose
 
-
+This repository demonstrates the use of GitHub and version control, including creating commits and pushing files from RStudio to GitHub.
